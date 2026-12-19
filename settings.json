@@ -1,9 +1,9 @@
 {
-  "name": "AFK Bot",
+  "name": "Negroboatki",
   "bot-account": {
-    "username": "Technoblade",
+    "username": "Negrobotaki",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
     "ip": "AragmaSMP.aternos.me",
